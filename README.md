@@ -2,7 +2,7 @@
 
 An empirical performance analysis evaluating and benchmarking five fundamental sorting algorithms under different dataset scales to optimize administrative workflows for a school registrar's office.
 
-## 👥 Project Contributors (Group 8)
+## Project Contributors (Group 8)
 * **Apacible, Enegue Eoghan L.**
 * **Aquino, Eugene Rosario**
 * **Cantalejo, Joven Terence**
@@ -11,7 +11,7 @@ An empirical performance analysis evaluating and benchmarking five fundamental s
 
 ---
 
-## 📊 Benchmarking Results
+## Benchmarking Results
 
 The primary metric evaluated was execution time (measured in milliseconds), comparing $O(N^2)$ algorithms against $O(N \log N)$ divide-and-conquer strategies.
 
